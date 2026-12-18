@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>yurtsev · Активность на GitHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://github.com/yurtsev">yurtsev <span>↗</span></a>
+    <span id="status" role="status">Загружаю статистику…</span>
+  </header>
+  <main hidden>
+    <div class="top">
+      <h1>Активность на GitHub</h1>
+      <nav aria-label="Период" id="years"></nav>
+    </div>
+    <section id="metrics" aria-label="За выбранный период"></section>
+    <section class="panel">
+      <div class="title"><h2>Календарь</h2><span id="period"></span></div>
+      <div class="scroll"><div id="grid" role="group" aria-label="Дни. Используйте стрелки для перемещения, Enter для выбора"></div></div>
+      <div class="legend">
+        <span>Выбери день, чтобы увидеть коммиты</span>
+        <span class="scale">Меньше <i></i><i></i><i></i><i></i><i></i> Больше</span>
+      </div>
+      <div id="detail" hidden>
+        <button id="close" aria-label="Закрыть сведения за день">×</button>
+        <div id="day" aria-live="polite"></div>
+      </div>
+    </section>
+    <div class="top">
+      <h2>Открытые коммиты</h2>
+      <select aria-label="Фильтр по месяцу" id="month"></select>
+    </div>
+    <div class="panels">
+      <section class="panel">
+        <div class="title"><h3>По месяцам</h3><span id="sum"></span></div>
+        <div id="monthly" class="chart"></div>
+      </section>
+      <section class="panel">
+        <div class="title"><h3>По времени суток</h3><span>Москва · UTC+3</span></div>
+        <div id="hourly" class="chart"></div>
+      </section>
+      <section class="panel">
+        <div class="title"><h3>Репозитории</h3><span id="repo-count"></span></div>
+        <div id="repos" class="list"></div>
+      </section>
+      <section class="panel">
+        <div class="title"><h3>Основной язык репозитория</h3></div>
+        <div id="languages" class="list"></div>
+      </section>
+    </div>
+    <footer>
+      Календарь показывает все контрибуции из публичного профиля GitHub.
+      Серии считаются внутри выбранного периода. В деталях и графиках ниже учитываются только
+      мои коммиты в основных ветках открытых репозиториев по дате авторства (МСК).
+      Поэтому числа могут различаться. Язык определяет GitHub для всего репозитория.
+      <a href="https://github.com/yurtsev/yurtsev">Исходный код ↗</a>
+    </footer>
+  </main>
+  <noscript>Для просмотра графиков включи JavaScript.</noscript>
+  <div id="tip" role="tooltip" hidden></div>
+</body>
+</html>

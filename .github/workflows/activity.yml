@@ -1,15 +1,26 @@
-name: Обновить календарь GitHub
+name: Календарь и интерактивная статистика
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "25 21 * * *"
-permissions:
-  contents: write
+    - cron: "25 0 * * *"
+concurrency:
+  group: profile-pages
+  cancel-in-progress: false
 jobs:
   calendar:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+      - run: python3 dashboard.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
       - run: python3 activity.py
       - name: Сохранить графики
         run: |
@@ -19,3 +30,15 @@ jobs:
           git add calendar.svg
           git commit -m 'Обновить графики активности'
           git push
+  publish:
+    needs: calendar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
