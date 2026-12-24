@@ -381,6 +381,7 @@
 <rect x="860" y="128" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="860" y="144" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="860" y="160" width="13" height="13" rx="3" fill="#202c34"/>
+<rect x="860" y="176" width="13" height="13" rx="3" fill="#202c34"/>
 <text x="28" y="31" >Контрибуций за год</text>
 <text x="28" y="66" font-size="32" fill="#34e4ce" font-weight="bold">1074</text>
 <text x="320" y="31" >Активных дней</text>
