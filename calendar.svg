@@ -160,10 +160,10 @@
 <rect x="364" y="176" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="364" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="364" y="208" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="380" y="112" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="380" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="380" y="128" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="380" y="144" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="380" y="160" width="13" height="13" rx="3" fill="#22bba9"/>
+<rect x="380" y="160" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="380" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="380" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="380" y="208" width="13" height="13" rx="3" fill="#155451"/>
@@ -171,15 +171,15 @@
 <text x="396" y="101" >июн</text>
 <rect x="396" y="128" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="396" y="144" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="396" y="160" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="396" y="160" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="396" y="176" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="396" y="192" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="396" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="396" y="208" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="412" y="112" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="412" y="128" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="412" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="412" y="160" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="412" y="176" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="412" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="412" y="192" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="412" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="428" y="112" width="13" height="13" rx="3" fill="#202c34"/>
@@ -204,14 +204,14 @@
 <rect x="460" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="460" y="192" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="460" y="208" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="476" y="112" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="476" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="476" y="128" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="476" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="476" y="160" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="476" y="176" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="476" y="192" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="476" y="208" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="492" y="112" width="13" height="13" rx="3" fill="#22bba9"/>
+<rect x="492" y="112" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="492" y="128" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="492" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="492" y="160" width="13" height="13" rx="3" fill="#202c34"/>
@@ -234,7 +234,7 @@
 <text x="524" y="101" >авг</text>
 <rect x="524" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="540" y="112" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="540" y="128" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="540" y="128" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="540" y="144" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="540" y="160" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="540" y="176" width="13" height="13" rx="3" fill="#202c34"/>
@@ -266,7 +266,7 @@
 <text x="604" y="101" >сен</text>
 <rect x="604" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="604" y="160" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="604" y="176" width="13" height="13" rx="3" fill="#22bba9"/>
+<rect x="604" y="176" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="604" y="192" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="604" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="620" y="112" width="13" height="13" rx="3" fill="#202c34"/>
@@ -290,7 +290,7 @@
 <rect x="652" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="652" y="192" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="652" y="208" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="668" y="112" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="668" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="668" y="128" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="668" y="144" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="668" y="160" width="13" height="13" rx="3" fill="#202c34"/>
@@ -298,7 +298,7 @@
 <rect x="668" y="176" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="668" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="668" y="208" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="684" y="112" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="684" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="684" y="128" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="684" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="684" y="160" width="13" height="13" rx="3" fill="#202c34"/>
@@ -306,11 +306,11 @@
 <rect x="684" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="684" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="700" y="112" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="700" y="128" width="13" height="13" rx="3" fill="#55f3d9"/>
+<rect x="700" y="128" width="13" height="13" rx="3" fill="#22bba9"/>
 <rect x="700" y="144" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="700" y="160" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="700" y="176" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="700" y="192" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="700" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="700" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="716" y="112" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="716" y="128" width="13" height="13" rx="3" fill="#155451"/>
@@ -321,7 +321,7 @@
 <rect x="716" y="208" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="732" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="732" y="128" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="732" y="144" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="732" y="144" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="732" y="160" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="732" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="732" y="192" width="13" height="13" rx="3" fill="#155451"/>
@@ -360,17 +360,17 @@
 <text x="812" y="101" >дек</text>
 <rect x="812" y="144" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="812" y="160" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="812" y="176" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="812" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="812" y="192" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="812" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="828" y="112" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="828" y="128" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="828" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="828" y="160" width="13" height="13" rx="3" fill="#155451"/>
-<rect x="828" y="176" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="828" y="176" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="828" y="192" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="828" y="208" width="13" height="13" rx="3" fill="#202c34"/>
-<rect x="844" y="112" width="13" height="13" rx="3" fill="#11877e"/>
+<rect x="844" y="112" width="13" height="13" rx="3" fill="#155451"/>
 <rect x="844" y="128" width="13" height="13" rx="3" fill="#11877e"/>
 <rect x="844" y="144" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="844" y="160" width="13" height="13" rx="3" fill="#202c34"/>
@@ -383,14 +383,15 @@
 <rect x="860" y="160" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="860" y="176" width="13" height="13" rx="3" fill="#202c34"/>
 <rect x="860" y="192" width="13" height="13" rx="3" fill="#55f3d9"/>
+<rect x="860" y="208" width="13" height="13" rx="3" fill="#202c34"/>
 <text x="28" y="31" >Контрибуций за год</text>
-<text x="28" y="66" font-size="32" fill="#34e4ce" font-weight="bold">1134</text>
+<text x="28" y="66" font-size="32" fill="#34e4ce" font-weight="bold">1165</text>
 <text x="320" y="31" >Активных дней</text>
 <text x="320" y="66" font-size="32" fill="#34e4ce" font-weight="bold">129</text>
 <text x="596" y="31" >Самая длинная серия</text>
 <text x="596" y="66" font-size="32" fill="#34e4ce" font-weight="bold">8 дн.</text>
 <text x="28" y="251" >По неделям</text>
-<text x="872" y="251" text-anchor="end">Пик: 78</text>
-<polygon points="34,330 34,330 50,330 66,330 82,316 98,324 114,329 130,321 146,327 162,328 178,320 194,308 210,325 226,327 242,330 258,324 274,325 290,305 306,325 322,320 338,326 354,317 370,305 386,272 402,287 418,315 434,330 450,329 466,318 482,296 498,293 514,330 530,330 546,299 562,328 578,330 594,330 610,299 626,330 642,320 658,278 674,282 690,314 706,272 722,268 738,291 754,320 770,318 786,304 802,325 818,308 834,307 850,293 866,279 866,330" fill="#34e4ce" opacity=".12"/>
-<polyline points="34,330 50,330 66,330 82,316 98,324 114,329 130,321 146,327 162,328 178,320 194,308 210,325 226,327 242,330 258,324 274,325 290,305 306,325 322,320 338,326 354,317 370,305 386,272 402,287 418,315 434,330 450,329 466,318 482,296 498,293 514,330 530,330 546,299 562,328 578,330 594,330 610,299 626,330 642,320 658,278 674,282 690,314 706,272 722,268 738,291 754,320 770,318 786,304 802,325 818,308 834,307 850,293 866,279" stroke="#34e4ce" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="872" y="251" text-anchor="end">Пик: 95</text>
+<polygon points="34,330 34,330 50,330 66,330 82,319 98,325 114,329 130,323 146,327 162,329 178,322 194,312 210,326 226,327 242,330 258,325 274,326 290,310 306,326 322,322 338,327 354,320 370,309 386,282 402,295 418,318 434,330 450,329 466,320 482,302 498,299 514,330 530,330 546,305 562,328 578,330 594,330 610,305 626,330 642,322 658,288 674,291 690,317 706,282 722,279 738,298 754,322 770,320 786,308 802,326 818,312 834,311 850,300 866,268 866,330" fill="#34e4ce" opacity=".12"/>
+<polyline points="34,330 50,330 66,330 82,319 98,325 114,329 130,323 146,327 162,329 178,322 194,312 210,326 226,327 242,330 258,325 274,326 290,310 306,326 322,322 338,327 354,320 370,309 386,282 402,295 418,318 434,330 450,329 466,320 482,302 498,299 514,330 530,330 546,305 562,328 578,330 594,330 610,305 626,330 642,322 658,288 674,291 690,317 706,282 722,279 738,298 754,322 770,320 786,308 802,326 818,312 834,311 850,300 866,268" stroke="#34e4ce" stroke-width="3" stroke-linejoin="round" fill="none"/>
 </g></svg>
